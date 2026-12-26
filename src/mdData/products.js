@@ -132,10 +132,17 @@ https://gxpass.h-x-s.dev/
 ## SeminarBase2 for OIT Campus Edition
 ![SeminarBase2](/files/SeminarBase2.png)
 
-https://lss.oit.ac.jp/~e1q23079/SeminarBase2/
+~https://lss.oit.ac.jp/~e1q23079/SeminarBase2/~
+※現在は公開終了しています．
 
 閲覧には学内ネットワークまたはVPNの接続および専用アカウントが必要です．
 
+## SeminarBase2 Powered by ext-27
+![SeminarBase2](/files/SeminarBase2.png)
+
+https://ext-27.h-x-s.dev/
+
+閲覧には学内ネットワークまたはVPNの接続および専用アカウントが必要です．
 
 `
 
