@@ -52,7 +52,7 @@ https://github.com/e1q23079/M5SesameUDPModule
 公開動画と秘密動画から，公開秘密動画への変換および，公開秘密動画を解析し，秘密動画の読み出しを行うためのプログラムです．
 
 ### Webサイト
-https://e1q23079.github.io/PhantoMovieWeb/
+https://rakushobo.com/webdesign2026/web/q23079/
 
 ### GitHub リポジトリ
 https://github.com/e1q23079/PhantoMovieWeb
