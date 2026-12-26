@@ -55,7 +55,7 @@ https://github.com/e1q23079/M5SesameUDPModule
 https://rakushobo.com/webdesign2026/web/q23079/
 
 ### GitHub リポジトリ
-https://github.com/e1q23079/PhantoMovieWeb
+https://github.com/e1q23079/PhantoMovie
 
 
 
